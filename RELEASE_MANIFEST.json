@@ -1,0 +1,10 @@
+{
+  "assets": [
+    {
+      "file": "pp_edpose_model.pth",
+      "run": "pp_edpose",
+      "sha256": "73dc597f5e573a99b49f1e3ee8e203f2d699f6fad89e994ac9e25a2fa8332939",
+      "mb": 12.3
+    }
+  ]
+}
